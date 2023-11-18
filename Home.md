@@ -1,5 +1,3 @@
-Welcome to the vertex wiki!
-
 ## Discord Environments
 
 We currently have two applications
